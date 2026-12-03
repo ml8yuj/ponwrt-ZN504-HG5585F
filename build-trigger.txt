@@ -1,0 +1,4 @@
+ci trigger
+upstream=ponwrt-ZN504-HG5585F@2026-12-03 (target fb86457f)
+local=2026-12-03 18:53:01 +08:00
+purpose=rebuild after WED/NPU + TDMA/PSE fixes
